@@ -11,6 +11,12 @@ set -ouex pipefail
 
 # this installs a package from fedora repos
 dnf5 install -y tmux 
+dnf5 install -y sway
+dnf5 install -y swaylock
+dnf5 install -y foot
+dnf5 install -y swayidle
+dnf5 install -y playerctl
+dnf5 install -y brightnessctl
 
 # Use a COPR Example:
 #
