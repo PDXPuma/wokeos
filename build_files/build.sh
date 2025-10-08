@@ -24,7 +24,12 @@ dnf5 install -y brightnessctl
 # dnf5 -y install package
 # Disable COPRs so they don't end up enabled on the final image:
 # dnf5 -y copr disable ublue-os/staging
+dnf5 -y copr enable ublue-os/packages
+dnf5 -y install ublue-brew
+dnf5 -y install ublue-fastfetch
+dnf5 -y install ublue-os-flatpak
 
+dnf5 -y copr disable ublue-os/packages
 #### Example for enabling a System Unit File
 
 systemctl enable podman.socket
